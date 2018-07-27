@@ -3,12 +3,15 @@ Welcome to the Assignment-Repo wiki!
 Cognizant Assignment Project
 =============================
 Getting Started
+----------------
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
 Prerequisites
+-------------
 You need to install JDK 1.8
 
 Deployment
+----------
 Consul Execution
 Download consul.zip file from the shared location.
 Extract to a folder
